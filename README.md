@@ -3,8 +3,8 @@
 **PixelMart** is a modern multi-vendor digital product marketplace built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Recharts**, and **Better Auth (MongoDB Adapter + JWT)**.
 
 ## Live Site URL
-- Production: `https://pixelmart-client.vercel.app` (update after Vercel deployment)
-- Backend API: `https://pixelmart-server.vercel.app`
+- Production: `https://pixelmart-client-jakaria3.vercel.app`
+- Backend API: `https://pixelmart-server-jakaria3.vercel.app`
 
 ## Purpose
 PixelMart enables independent digital creators to publish, price, and sell website templates, Figma UI kits, source code packages, 3D icons, illustrations, e-books, and pitch decks, while buyers can discover assets via server-side search/filters or Gemini AI recommendations, purchase securely with Stripe, and unlock private downloads immediately.
